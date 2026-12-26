@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/corcao/",
-    "lastUpdated": "2026-08-11",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). Contested characterizations are attributed to their authors — never asserted in the site's own voice — and dates not yet verified against a primary source carry a ? flag. Known limits of this snapshot: publication years of several books are discordant across the standard sources and are flagged per work rather than silently chosen; the 1978 press obituaries are attested via scholarship while the newspaper pages themselves await capture (the Hemeroteca Digital, memoria.bn.gov.br, is geo-blocked outside Brazil); olavodecarvalho.org now serves hijacked content, so Olavo de Carvalho's texts on Corção await Wayback or print capture and are represented here only through the lecture-transcription corpus; and the military-regime thread is carried as attributed framings in both directions — critical scholarship names his role, sympathetic profiles omit it, and this dataset records both without adjudicating.",
     "vizChips": [
       { "href": "#chronology", "label": "📜 Chronology" },
@@ -25,7 +25,7 @@
         {
           "id": "press-regime",
           "label": "Press, politics and the military regime",
-          "basis": "Jalles de Paula's studies of Corção's newspaper crônicas (1953–1975), which periodize his press career and his regime-era positions. His 'apostle of the linha-dura' reading is his own; the admiring profiles' omission of the thread is documented alongside it.",
+          "basis": "Jalles de Paula's studies of Corção's newspaper crônicas (1953–1975), which periodize his press career and his regime-era positions. His 'apostle of the linha-dura' reading is Jalles's own; the admiring profiles' omission of the thread is documented alongside it.",
           "sources": ["jalles-rbh-2012", "cdb-48anos"]
         },
         {
@@ -73,7 +73,7 @@
     },
     {
       "label": "Engineering career",
-      "value": "Left the Escola Politécnica in his final year (1920); assistant in astronomy there from 1925; radiotelegraphy at Radiobrás 1926–1937; professor of electronics at the Escola Técnica do Exército (today's IME) from 1935; professor at the Faculdade Nacional de Engenharia from 1951; retired from all three posts in 1966.",
+      "value": "Left the Escola Politécnica in his final year (1920); assistant in astronomy there from 1925; radiotelegraphy at Radiobrás 1926–1937; professor of electronics at the Escola Técnica do Exército (today's IME) from 1935; professor at the Faculdade Nacional de Engenharia from 1951; also taught in the internal courses of the Companhia Telefônica Brasileira (CTB). Retired in 1966 from the IME, the engineering school and the CTB.",
       "sources": ["cpdoc-corcao"]
     },
     {
@@ -88,8 +88,8 @@
     },
     {
       "label": "Principal works",
-      "value": "A Descoberta do Outro (Agir, 1944; conversion narrative); Três Alqueires e Uma Vaca (Agir, 1946 — 1945 per the DHBB); Lições de Abismo (Agir, 1950; his only novel); As Fronteiras da Técnica (Agir — year discordant across sources: 1951 DHBB, 1952 BN bibliography, 1953 ANPUH, 1954 Permanência); Dez Anos (Agir, 1956); Claro Escuro (Agir, 1958); Machado de Assis (Agir, 1959); Patriotismo e Nacionalismo (Ed. Presença, 1960 — single source); O Desconcerto do Mundo (Agir, 1965 — 1964 per DHBB, 1961 per ANPUH); Dois Amores, Duas Cidades (Agir, 1967, 2 vols); A Tempo e Contratempo (Permanência, 1969); Progresso e Progressismo (1970 per Permanência's site, 1974 per the BN bibliography); O Século do Nada (Record, 1973); posthumously, Conversa em Sol Menor (memoirs, 1980 — single-source year) and As Descontinuidades da Criação (Permanência, 1992).",
-      "sources": ["cpdoc-corcao", "permanencia-biblio", "bn-revistadolivro-57", "jalles-anpuh-2011", "krause-blog"]
+      "value": "A Descoberta do Outro (Agir, 1944; conversion narrative); Três Alqueires e Uma Vaca (Agir, 1946 — 1945 per the DHBB); Lições de Abismo (Agir; his only novel — 1950 per the DHBB and Permanência, 1951 per Jalles de Paula and the BN bibliography); As Fronteiras da Técnica (Agir — year discordant across sources: 1951 DHBB, 1952 BN bibliography, 1953 ANPUH, 1954 Permanência); Dez Anos (Agir, 1956 — 1957 per the BN bibliography); Claro Escuro (Agir, 1958); Machado de Assis (Agir, 1959); Patriotismo e Nacionalismo (Agir, 1950 per the BN bibliography; Ed. Presença, 1960 per Permanência); O Desconcerto do Mundo (Agir, 1965 — 1964 per DHBB, 1961 per ANPUH); Dois Amores, Duas Cidades (Agir, 1967, 2 vols); A Tempo e Contratempo (Permanência, 1969); Progresso e Progressismo (1970 per Permanência's site, 1974 per the BN bibliography); O Século do Nada (Record, 1973); posthumously, Conversa em Sol Menor (Agir/INL-MEC, 1980; collected memoirs, compiled by Paulo Rodrigues) and As Descontinuidades da Criação (Permanência, 1992).",
+      "sources": ["cpdoc-corcao", "permanencia-biblio", "bn-revistadolivro-57", "jalles-anpuh-2011", "jalles-cap-2012", "krause-blog"]
     },
     {
       "label": "Prizes and honours",
@@ -103,8 +103,8 @@
     },
     {
       "label": "Documented ruptures",
-      "value": "With Alceu Amoroso Lima and the Centro Dom Vital (1963, taking about 200 associates with him); with Jacques Maritain, his 'master of conversion', dated by Jalles de Paula to the Vatican II years; with the Rio hierarchy in the public clashes with Dom Eugênio Sales (1972 and 1973); and with the Brazilian Benedictine Congregation (July 1974). No Corção–TFP rupture is documented in the sources reached — see the disambiguation section for the three framings of that relation.",
-      "sources": ["cpdoc-corcao", "jalles-anpuh-2011", "jalles-cap-2012"]
+      "value": "With Alceu Amoroso Lima and the Centro Dom Vital (1963, taking about 200 associates with him); with Jacques Maritain, his 'master of conversion', dated by Jalles de Paula to the Vatican II years; with the Rio hierarchy in the public clashes with Dom Eugênio Sales (1972 and 1973) and the archdiocese's public condemnation of January 1976; and with the Brazilian Benedictine Congregation (1974). No Corção–TFP rupture is documented in the sources reached — see the disambiguation section for the four framings of that relation.",
+      "sources": ["cpdoc-corcao", "jalles-anpuh-2011", "jalles-cap-2012", "jalles-rbhr-2013"]
     }
   ],
   "events": [
@@ -191,12 +191,16 @@
     {
       "year": 1950,
       "date": "1950",
-      "dateVerified": true,
+      "dateVerified": false,
       "place": "Rio de Janeiro, Brazil",
       "title": "Lições de Abismo (Agir), his only novel",
       "text": "Publishes Lições de Abismo, widely translated. The prize it won is contested across the sources: the DHBB says a UNESCO prize in 1955, Permanência's bibliography a UNESCO award in 1954, and the Portuguese Wikipedia an IBCC prize in 1954 — recorded here as a discordance, not resolved.",
-      "dateNote": "The book year 1950 is consistent across sources; the prize name and year are not (UNESCO 1955 per DHBB; UNESCO 1954 per Permanência; IBCC 1954 per pt.wikipedia).",
-      "sources": ["cpdoc-corcao", "permanencia-biblio", "wiki-corcao"],
+      "dateNote": "The book year is discordant: 1950 per the DHBB and Permanência's bibliography, 1951 per Jalles de Paula and the BN bibliography. So are the prize name and year (UNESCO 1955 per DHBB; UNESCO 1954 per Permanência; IBCC 1954 per pt.wikipedia).",
+      "dateClaims": [
+        {"year": 1950, "by": "the DHBB and Permanência's bibliography", "sources": ["cpdoc-corcao", "permanencia-biblio"]},
+        {"year": 1951, "by": "Jalles de Paula and the Biblioteca Nacional's bibliography", "sources": ["jalles-anpuh-2011", "jalles-cap-2012", "bn-revistadolivro-57"]}
+      ],
+      "sources": ["cpdoc-corcao", "permanencia-biblio", "wiki-corcao", "jalles-anpuh-2011", "jalles-cap-2012", "bn-revistadolivro-57"],
       "threads": ["works-reception"]
     },
     {
@@ -235,8 +239,8 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "Leaves the Centro Dom Vital with about 200 associates",
-      "text": "After Alceu Amoroso Lima's Jornal do Brasil page defending the Church of dialogue — 'uma espécie de Encíclica do Alceu', in Corção's phrase as recalled by Fleichman — Corção, then vice-president of the Centro Dom Vital and editor of A Ordem, leaves the Centro taking about 200 associates. Alceu's contemporaneous reading, quoted by Jalles de Paula: 'o medo da liberdade e o culto da autoridade tornaram-se as bases dos argumentos' of Corção. Fleichman's memoir has Cardinal Jaime Câmara siding with Corção's group ('vocês fiquem, quem vai sair é ele') — Permanência-side testimony, labeled.",
-      "sources": ["cpdoc-corcao", "cpdoc-cdv", "permanencia-fleichman", "jalles-rbh-2012", "bn-revistadolivro-57"],
+      "text": "After Alceu Amoroso Lima's Jornal do Brasil page defending the Church of dialogue — 'uma espécie de Encíclica do Alceu', in Corção's phrase as recalled by Fleichman — Corção, then vice-president of the Centro Dom Vital and editor of A Ordem, leaves the Centro taking about 200 associates. Jalles de Paula, crediting the observation to Alceu, writes that fear of liberty and the cult of authority became the bases of Corção's arguments; the sentence is Jalles's. Alceu's own words are in a letter to his daughter of 25 March 1963: in Corção, Carlos Lacerda and others he saw the passion for liberty 'ceder ao medo da liberdade e ao culto da autoridade'. Fleichman's memoir — Permanência-side testimony — has Cardinal Jaime Câmara first promising Corção's group 'vocês fiquem, quem vai sair é ele'; but Alceu refused to resign, 'o cardeal não fez nada', and Corção told him 'nós estamos realmente decepcionados'.",
+      "sources": ["cpdoc-corcao", "cpdoc-cdv", "permanencia-fleichman", "jalles-rbh-2012", "rodrigues-cap-2012", "bn-revistadolivro-57"],
       "threads": ["church-disputes"]
     },
     {
@@ -255,7 +259,7 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "Hails the 1964 coup in the Diário de Notícias",
-      "text": "In columns of 3 and 5 April 1964, quoted by Jalles de Paula, Corção greets the military movement as the 'triunfo da democracia' and argues against restoring 'os direitos que eles mesmos, violentamente, destruíram'. His summary formula, quoted in the DHBB: the movement 'possibilitou, com um mínimo de choques, libertarmo-nos da sarna esquerdista que já estava no poder'. The characterizations of what this made him are attributed both ways in this dataset — see the disambiguation section.",
+      "text": "In columns of 3 and 5 April 1964, quoted by Jalles de Paula, Corção greets the military movement — in Jalles's words, as the triumph of a 'democracia [que], com seus tenazes e obscuros valores, retoma[va] seus direitos ofendidos' — and calls it 'infinitamente estúpido' to respect, for the communists, 'as nomeações, as imunidades, os direitos que eles mesmos, violentamente, destruíram'. His summary formula, quoted in the DHBB: the movement 'possibilitou, com um mínimo de choques, libertarmo-nos da sarna esquerdista que já estava no poder'. The characterizations of what this made him are attributed both ways in this dataset — see the disambiguation section.",
       "sources": ["jalles-rbh-2012", "cpdoc-corcao"],
       "threads": ["press-regime"]
     },
@@ -265,7 +269,8 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "The linha-dura option; campaigns against Alceu, Dom Hélder and Sobral Pinto",
-      "text": "Jalles de Paula documents the turn: on the Arraes habeas corpus, 28 October 1965, 'Acima do STF está o espírito democrático da Revolução'; a crônica of 16 September accuses Alceu Amoroso Lima of inciting youth 'pela causa comunista'; campaigns follow against Dom Hélder Câmara and even Sobral Pinto. Jalles's thesis — that Corção was 'um dos artífices' of the legitimation of the regime's anti-democratic bases — is his reading, recorded here as such; the admiring profiles omit this thread entirely, which is recorded too.",
+      "text": "Jalles de Paula documents the turn: on the Arraes habeas corpus, 28 April 1965, 'Acima do STF está o espírito democrático da Revolução'; on 28 October 1965, defending the AI-2, 'A ditadura é um mal menor'; a crônica of 16 September 1966 accuses Alceu Amoroso Lima of inciting youth 'pela causa comunista'; campaigns follow against Dom Hélder Câmara and even Sobral Pinto. Jalles's thesis — that Corção was 'um dos artífices' of the legitimation of the regime's anti-democratic bases — is Jalles's reading, recorded here as such; the admiring profiles omit this thread entirely, which is recorded too.",
+      "dateNote": "Jalles de Paula prints 'No dia 28' and '16 de setembro' without a year. The month and years given here follow from the order of that account: the Supreme Court ruling 'em abril' of 1965, and a passage between August 1966 and March 1967.",
       "sources": ["jalles-rbh-2012", "cdb-48anos"],
       "threads": ["press-regime", "church-disputes"]
     },
@@ -275,8 +280,13 @@
       "dateVerified": false,
       "place": "Rio de Janeiro, Brazil",
       "title": "Ends the Diário de Notícias collaboration; joins the Conselho Federal de Cultura",
-      "text": "The DHBB has him ending the Diário de Notícias collaboration in 1967 and joining the newly created Conselho Federal de Cultura the same year; Jalles de Paula has him leaving the paper in March 1968.",
-      "dateNote": "1967 per the DHBB; March 1968 per Jalles de Paula — a minor discrepancy the sources do not reconcile, so the flag stays.",
+      "text": "The DHBB has him ending the Diário de Notícias collaboration in 1967 and joining the newly created Conselho Federal de Cultura the same year; Jalles de Paula has him on the council from 1966 and leaving the paper in March 1968.",
+      "dateNote": "Both dates are discordant. Leaving the paper: 1967 per the DHBB, March 1968 per Jalles de Paula. Joining the council: 1967 per the DHBB, 1966 per Jalles de Paula. The sources do not reconcile them, so the flag stays.",
+      "dateClaims": [
+        {"year": 1966, "by": "Jalles de Paula, for joining the council", "sources": ["jalles-rbh-2012"]},
+        {"year": 1967, "by": "the DHBB, for both changes", "sources": ["cpdoc-corcao"]},
+        {"year": 1968, "by": "Jalles de Paula, for leaving the paper (March)", "sources": ["jalles-rbh-2012"]}
+      ],
       "sources": ["cpdoc-corcao", "jalles-rbh-2012"],
       "threads": ["press-regime", "life"]
     },
@@ -358,7 +368,7 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "Campaign against the Dominicans; convergence with former adversaries of the TFP milieu",
-      "text": "After the arrests of the Dominican friars, Corção campaigns against the order. Jalles de Paula: 'Corção não estava sozinho nessa batalha: a TFP e o grupo da revista Hora Presente comungavam as mesmas idéias. Unindo-se a antigos adversários, Corção rompia mais uma vez com o conservador que fora nos anos 1950.' That is a convergence with former 1950s adversaries, in Jalles's framing — not a rupture with the TFP, of which no document was found; see the disambiguation section for the three framings of the Corção–TFP relation.",
+      "text": "After the arrests of the Dominican friars, Corção campaigns against the order. Jalles de Paula: 'Corção não estava sozinho nessa batalha: a TFP e o grupo da revista Hora Presente comungavam as mesmas idéias. Unindo-se a antigos adversários, Corção rompia mais uma vez com o conservador que fora nos anos 1950.' That is a convergence with former adversaries, in Jalles's framing; the passage does not date the earlier hostility — its '1950s' describes Corção, and the TFP was founded in 1960. It is not a rupture with the TFP, of which no document was found; see the disambiguation section for the four framings of the Corção–TFP relation.",
       "sources": ["jalles-anpuh-2011"],
       "threads": ["church-disputes", "press-regime", "permanencia"]
     },
@@ -404,23 +414,39 @@
     },
     {
       "year": 1974,
-      "date": "1974-07-01",
+      "date": "1974",
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "Rupture with the Brazilian Benedictine Congregation",
-      "text": "A public exchange in the Jornal do Brasil of 1 July 1974 marks the official rupture between Corção — a Benedictine oblate since his conversion years — and the Congregação Beneditina Brasileira: 'romperiam oficialmente suas relações na década de 1970' (Jalles de Paula).",
+      "text": "Dom Basílio Penido, abbot president of the Congregação Beneditina Brasileira, publishes a full-page article against Corção in the Jornal do Brasil; Corção replies in O Globo of 4 July 1974. The exchange marks the official rupture between Corção — a Benedictine oblate since his conversion years — and the Congregation: 'romperiam oficialmente suas relações na década de 1970' (Jalles de Paula).",
+      "dateNote": "Jalles de Paula's chapter dates the abbot's article two ways: 1 June 1974 in the running text, 1 July 1974 in the citation. Corção's reply is dated 4 July 1974. The newspaper pages themselves were not reached.",
       "sources": ["jalles-cap-2012"],
       "threads": ["church-disputes"]
     },
     {
       "year": 1974,
-      "date": "early–mid 1970s",
+      "date": "1970s",
       "dateVerified": false,
       "place": "Rio de Janeiro, Brazil",
       "title": "Progressive blindness; reported contacts with Archbishop Lefebvre and Dom Castro Mayer",
-      "text": "The DHBB records his progressive loss of sight in the 1970s, narrowing his writing to Church subjects. The Centro Dom Bosco — a sympathetic traditionalist source, and the only one reached for these claims — reports a meeting with Archbishop Marcel Lefebvre in the early 1970s and collaboration with Dom Antônio de Castro Mayer, calling Corção 'decisivo na preservação da Missa de Sempre no Brasil'. Single-source, attributed, unverified.",
-      "sources": ["cpdoc-corcao", "cdb-48anos"],
+      "text": "The DHBB records his progressive loss of sight in the 1970s, narrowing his writing to Church subjects. The Centro Dom Bosco — a sympathetic traditionalist source — says Corção met Archbishop Marcel Lefebvre at the start of the 1970s and describes ties between Permanência, Lefebvre and Dom Antônio de Castro Mayer; it credits 'essa colaboração entre os três', not Corção alone, with a 'papel decisivo na preservação da Missa de Sempre no Brasil'. Fleichman's interview — Permanência-side testimony — dates it differently: 'em 76, ele descobriu monsenhor Lefèbvre'. Attributed, unverified.",
+      "dateNote": "The year of the contact with Lefebvre is discordant. Fleichman's interview is not consistent with itself either: it also says the group came to know Lefebvre only 'cerca de quinze anos depois' of the revista's first issue.",
+      "dateClaims": [
+        {"year": 1970, "to": 1973, "by": "Centro Dom Bosco, for meeting Lefebvre ('no início da década de 1970', no year given; drawn here as 1970–73)", "sources": ["cdb-48anos"]},
+        {"year": 1976, "by": "Júlio Fleichman, for discovering Lefebvre", "sources": ["permanencia-fleichman"]}
+      ],
+      "sources": ["cpdoc-corcao", "cdb-48anos", "permanencia-fleichman"],
       "threads": ["life", "church-disputes"]
+    },
+    {
+      "year": 1976,
+      "date": "1976-01-22",
+      "dateVerified": true,
+      "place": "Rio de Janeiro, Brazil",
+      "title": "Attacks Paul VI over Spain; the archdiocese publicly condemns him",
+      "text": "In a column of 22 January 1976 on Paul VI's criticism of death sentences in Spain, Corção writes: 'não posso crer que tais palavras foram pronunciadas por um Papa Católico'. The next day Dom Eugênio Sales issues a declaration that the archdiocese 'condena com veemência a atitude do Sr. Gustavo Corção' and warns the faithful that such statements 'conduzem à ruptura com a Comunhão Eclesial' (O Globo, 24 January 1976). Both texts are quoted via Jalles de Paula, who reads the episode as the break of Corção's last tie to Catholicism, his ultramontanism.",
+      "sources": ["jalles-anpuh-2011", "jalles-rbhr-2013"],
+      "threads": ["church-disputes"]
     },
     {
       "year": 1978,
@@ -436,11 +462,11 @@
     {
       "year": 1980,
       "date": "1980",
-      "dateVerified": false,
+      "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
-      "title": "Posthumous memoirs: Conversa em Sol Menor",
-      "text": "His memoirs Conversa em Sol Menor appear posthumously. The 1980 year rests on a single sympathetic source (an admirer's chronology), so the flag stays.",
-      "sources": ["krause-blog"],
+      "title": "Posthumous collected memoirs: Conversa em Sol Menor",
+      "text": "Conversa em Sol Menor appears posthumously: 'memórias recolhidas', compiled and organized by Paulo Rodrigues and published by Agir with INL-MEC in 1980, per the Biblioteca Nacional's bibliography.",
+      "sources": ["bn-revistadolivro-57", "cpdoc-corcao", "krause-blog"],
       "threads": ["works-reception"]
     },
     {
@@ -459,7 +485,7 @@
       "dateVerified": true,
       "place": "São Paulo, Brazil",
       "title": "Melhores Crônicas — Gustavo Corção (Global)",
-      "text": "Global publishes Melhores Crônicas — Gustavo Corção, organized by Luis Paulo Horta — the first major trade-press return of his work.",
+      "text": "Global publishes Melhores Crônicas — Gustavo Corção, organized by Luis Paulo Horta.",
       "sources": ["bn-revistadolivro-57"],
       "threads": ["works-reception"]
     },
@@ -489,7 +515,7 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "Permanência's commemorative and scholarly editions",
-      "text": "Permanência publishes Gustavo Corção tomista (2012, org. Lourenço Fleichman), Uma teologia da história (2015), A Igreja Católica e a Outra (2018, 'Edição comemorativa dos 50 anos de fundação de Permanência'), and Maurício Barcellos's UFRJ thesis as Gustavo Corção — A crítica do amor puro (2020). A modern complete-works reedition (~10 volumes) is attested at Vide Editorial via retail listings; the publisher's pages were bot-walled this session, so that edition stays marked to verify.",
+      "text": "Permanência publishes Gustavo Corção tomista (2012, org. Lourenço Fleichman), Uma teologia da história (2015), A Igreja Católica e a Outra (2018, 'Edição comemorativa dos 50 anos de fundação de Permanência'), and Marcos Cotrim de Barcellos's UFRJ thesis as Gustavo Corção — A crítica do amor puro (2020). A modern complete-works reedition (~10 volumes) is attested at Vide Editorial via retail listings; the publisher's pages were bot-walled this session, so that edition stays marked to verify.",
       "sources": ["bn-revistadolivro-57", "permanencia-biblio", "vide-kit"],
       "threads": ["works-reception", "permanencia"]
     },
@@ -499,7 +525,7 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "The Biblioteca Nacional's Revista do Livro carries a Corção dossier",
-      "text": "Revista do Livro n.57 (ano 21, 2023), the Fundação Biblioteca Nacional's review, carries a dossier on Corção, including work by Maurício Barcellos and the facsimile of Maritain's 1959 letter.",
+      "text": "Revista do Livro n.57 (ano 21, 2023), the Fundação Biblioteca Nacional's review, carries a dossier on Corção, including work by Marcos Cotrim de Barcellos and the facsimile of Maritain's 1959 letter.",
       "sources": ["bn-revistadolivro-57"],
       "threads": ["works-reception"]
     }
@@ -507,17 +533,17 @@
   "figures": [
     {
       "name": "Alceu Amoroso Lima (Tristão de Ataíde)",
-      "role": "Catholic intellectual, president of the Centro Dom Vital from 1928; Corção's sponsor into Catholic letters in 1939 and his chief adversary after 1953/1963. Both directions are documented: Corção's press campaigns against him (the 16 September crônica accusing him of inciting youth 'pela causa comunista', per Jalles de Paula) and Alceu's reading of Corção ('o medo da liberdade e o culto da autoridade'). Alceu nonetheless wrote the Jornal do Brasil obituary of Corção and, per a single-source Wikipedia detail, attended his seventh-day mass.",
+      "role": "Catholic intellectual, president of the Centro Dom Vital from 1928; Corção's sponsor into Catholic letters in 1939 and his chief adversary after 1953/1963. Both directions are documented: Corção's press campaigns against him (the crônica of 16 September 1966 accusing him of inciting youth 'pela causa comunista', per Jalles de Paula) and Alceu's reading of Corção (a letter of 25 March 1963 sees in him the passion for liberty 'ceder ao medo da liberdade e ao culto da autoridade'). Alceu nonetheless wrote the Jornal do Brasil obituary of Corção and, per a single-source Wikipedia detail, attended his seventh-day mass.",
       "dates": "1893–1983",
       "country": "Brazil",
-      "sources": ["cpdoc-alceu", "jalles-rbh-2012", "jalles-cap-2012", "wiki-corcao"]
+      "sources": ["cpdoc-alceu", "jalles-rbh-2012", "rodrigues-cap-2012", "jalles-cap-2012", "wiki-corcao"]
     },
     {
       "name": "Plinio Corrêa de Oliveira",
-      "role": "Founder of the TFP (1960). His relation to Corção is a matter of parallel, sometimes converging traditionalisms, framed three ways by the sources: the DHBB lists Corção as a collaborator of publications it links to the TFP, including Permanência; Permanência's own history never mentions the TFP; and Jalles de Paula calls the TFP milieu Corção's 'antigos adversários' whom he joined circa 1969. No primary document of a Corção–Plinio rupture was found in the sources reached — see the disambiguation section.",
+      "role": "Founder of the TFP (1960). His relation to Corção is a matter of parallel, sometimes converging traditionalisms, framed four ways by the sources: the DHBB lists Corção as a collaborator of publications it links to the TFP, including Permanência; Permanência's own history never mentions the TFP; Jalles de Paula calls the TFP milieu Corção's 'antigos adversários' whom he joined circa 1969; and the Mosteiro da Santa Cruz's profile has him 'collaborating with the TFP'. No primary document of a Corção–Plinio rupture was found in the sources reached — see the disambiguation section.",
       "dates": "1908–1995",
       "country": "Brazil",
-      "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011"]
+      "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011", "mosteiro-corcao"]
     },
     {
       "name": "Júlio Fleichman",
@@ -540,17 +566,17 @@
     },
     {
       "name": "Dom Jaime de Barros Câmara",
-      "role": "Cardinal-archbishop of Rio de Janeiro. Per Fleichman's memoir — Permanência-side testimony — he sided with Corção's group in the Centro Dom Vital dispute ('vocês fiquem, quem vai sair é ele') and celebrated Permanência's founding mass on 29 September 1968.",
+      "role": "Cardinal-archbishop of Rio de Janeiro. Per Fleichman's memoir — Permanência-side testimony — he told Corção's group in the Centro Dom Vital dispute 'vocês fiquem, quem vai sair é ele', but in the end 'não fez nada', and Corção told him the group was 'realmente decepcionados'; he later celebrated Permanência's founding mass on 29 September 1968.",
       "dates": "1894–1971",
       "country": "Brazil",
       "sources": ["permanencia-fleichman", "permanencia-quemsomos"]
     },
     {
       "name": "Dom Eugênio Sales",
-      "role": "Archbishop of Rio de Janeiro from 1971. His side of the 1972 clash and the Curia's 1973 note exhorting the faithful not to follow 'pessoas que… hoje se excedem' constitute the hierarchy's formal public distancing from Corção.",
+      "role": "Archbishop of Rio de Janeiro from 1971. His side of the 1972 clash and the Curia's 1973 note exhorting the faithful not to follow 'pessoas que… hoje se excedem' were followed by the archdiocese's declaration of January 1976, which 'condena com veemência a atitude do Sr. Gustavo Corção' after a column against Paul VI.",
       "dates": "1920–2012",
       "country": "Brazil",
-      "sources": ["jalles-anpuh-2011"]
+      "sources": ["jalles-anpuh-2011", "jalles-rbhr-2013"]
     },
     {
       "name": "Carlos Lacerda",
@@ -575,10 +601,10 @@
     },
     {
       "name": "Olavo de Carvalho",
-      "role": "Philosopher-polemicist of a later generation who called himself a reader and admirer of Corção and recommended his books in the Curso Online de Filosofia; the comparison of him to Corção ('o Olavo de Carvalho dos anos 1960') circulated in the 2019 press and he is reported to have rejected it. His own site's Corção texts are unreachable — the domain now serves hijacked content — so his written engagement awaits Wayback or print capture; the lecture corpus is the documented vehicle here.",
+      "role": "Philosopher-polemicist of a later generation who called himself a reader and admirer of Corção and recommended his books in the Curso Online de Filosofia; the comparison of him to Corção ('o Olavo de Carvalho dos anos 1960') comes from a Gazeta do Povo headline of 14 November 2019; no source was found for the report that he rejected it (to verify). His own site's Corção texts are unreachable — the domain now serves hijacked content — so his written engagement awaits Wayback or print capture; the lecture corpus is the documented vehicle here.",
       "dates": "1947–2022",
       "country": "Brazil",
-      "sources": ["cof-transcriptions"]
+      "sources": ["cof-transcriptions", "gazeta-corcao-2019"]
     }
   ],
   "organizations": [
@@ -600,13 +626,13 @@
       "name": "Sociedade Brasileira de Defesa da Tradição, Família e Propriedade (TFP)",
       "founded": "1960",
       "place": "São Paulo, Brazil",
-      "relation": "Founded by Plinio Corrêa de Oliveira with the support of bishops Castro Mayer and Sigaud. Its relation to Corção is framed three ways in the sources, and this dataset asserts none of them as the fact of the matter: (1) the DHBB lists Corção as a collaborator of 'publicações dadas à… TFP, como a revista carioca Permanência e a paulista Hora Presente' — a linkage Permanência's own history contradicts; (2) Permanência's telling never mentions the TFP at all; (3) Jalles de Paula describes 1950s adversarial relations followed by convergence circa 1969 — 'unindo-se a antigos adversários' — in the Dominicans campaign. No documented Corção–TFP rupture exists in the sources reached.",
-      "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011"]
+      "relation": "Founded by Plinio Corrêa de Oliveira with the support of bishops Castro Mayer and Sigaud. Its relation to Corção is framed four ways in the sources, and this dataset asserts none of them as the fact of the matter: (1) the DHBB lists Corção as a collaborator of 'publicações dadas à… TFP, como a revista carioca Permanência e a paulista Hora Presente' — a linkage Permanência's own history contradicts; (2) Permanência's telling never mentions the TFP at all; (3) Jalles de Paula describes a convergence with former adversaries circa 1969 — 'unindo-se a antigos adversários' — in the Dominicans campaign, without dating the earlier hostility; (4) the Mosteiro da Santa Cruz's sympathetic profile has Corção 'collaborating with the TFP … and with the magazine Permanência (of its organization)'. No documented Corção–TFP rupture exists in the sources reached.",
+      "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011", "mosteiro-corcao"]
     },
     {
       "name": "Congregação Beneditina Brasileira",
       "place": "Brazil",
-      "relation": "Corção was a Benedictine oblate (name Paulo) from his conversion years at the Mosteiro de São Bento in Rio. A public exchange in the Jornal do Brasil of 1 July 1974 marked the official rupture of their relations.",
+      "relation": "Corção was a Benedictine oblate (name Paulo) from his conversion years at the Mosteiro de São Bento in Rio. The public exchange of 1974 between its abbot president, Dom Basílio Penido (Jornal do Brasil), and Corção (O Globo, 4 July) marked the official rupture of their relations.",
       "sources": ["cpdoc-corcao", "jalles-cap-2012"]
     },
     {
@@ -631,16 +657,16 @@
       "name": "Conselho Federal de Cultura",
       "founded": "1966",
       "place": "Rio de Janeiro, Brazil",
-      "relation": "The federal culture council of the military-regime years; Corção was a member from 1967, per the DHBB.",
-      "sources": ["cpdoc-corcao"]
+      "relation": "The federal culture council of the military-regime years; Corção was a member from 1967 per the DHBB, from 1966 per Jalles de Paula.",
+      "sources": ["cpdoc-corcao", "jalles-rbh-2012"]
     }
   ],
   "disambiguation": {
     "items": [
       {
-        "title": "There is no documented Corção–TFP rupture — three framings of the relation",
-        "text": "A rupture between Corção and the TFP or Plinio Corrêa de Oliveira circulates informally, but no primary document of one was found in the sources reached this session — while the same searches found the Alceu/Centro Dom Vital rupture (1963) and the Benedictine rupture (1974) immediately, which is the positive control. What the sources actually offer is three framings: the DHBB's claim (1968) that Corção collaborated in 'publicações dadas à… TFP', naming Permanência and Hora Presente; Permanência's own history, which recounts an independent foundation by Centro Dom Vital dissidents and never mentions the TFP; and Jalles de Paula's reading — 1950s adversarial relations, then convergence circa 1969, 'unindo-se a antigos adversários', in the Dominicans campaign. This dataset records all three and asserts none. The documented late-life ruptures are with the hierarchy (Dom Eugênio Sales, 1972–73) and with the Brazilian Benedictine Congregation (1974).",
-        "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011", "jalles-cap-2012"]
+        "title": "There is no documented Corção–TFP rupture — four framings of the relation",
+        "text": "A rupture between Corção and the TFP or Plinio Corrêa de Oliveira circulates informally, but no primary document of one was found in the sources reached this session — while the same searches found the Alceu/Centro Dom Vital rupture (1963) and the Benedictine rupture (1974) immediately, which is the positive control. What the sources actually offer is four framings: the DHBB's claim that from 1968 Corção collaborated in 'publicações dadas à… TFP', naming Permanência and Hora Presente; Permanência's own history, which recounts an independent foundation by Centro Dom Vital dissidents and never mentions the TFP; Jalles de Paula's reading — convergence circa 1969, 'unindo-se a antigos adversários', in the Dominicans campaign, with the earlier hostility left undated; and the sympathetic profile by the Mosteiro da Santa Cruz, which has Corção 'collaborating with the TFP … and with the magazine Permanência (of its organization)', a wording that does not say whose organization is meant. This dataset records all four and asserts none. The documented late-life ruptures are with the hierarchy (Dom Eugênio Sales, 1972–73 and January 1976) and with the Brazilian Benedictine Congregation (1974).",
+        "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011", "jalles-cap-2012", "mosteiro-corcao"]
       },
       {
         "title": "Permanência is three things — and its founding date is layered",
@@ -654,8 +680,8 @@
       },
       {
         "title": "Corção admired by Olavo de Carvalho vs. Corção compared to him",
-        "text": "Two distinct claims circulate. That Olavo de Carvalho was a reader and admirer of Corção is supported: he recommended Corção's books in his online course (community transcriptions, with one file mangling the name as 'Corsão'), and discussed a Permanência response to himself in a 2012 lecture. That Corção was 'the Olavo de Carvalho of the 1960s' is a press comparison of November 2019 which Olavo is reported to have rejected. His own site's Corção texts cannot currently be verified — olavodecarvalho.org now serves hijacked content — so the written record of both claims awaits Wayback or print capture; until then the lecture corpus, cited by file and date, is the documented vehicle.",
-        "sources": ["cof-transcriptions"]
+        "text": "Two distinct claims circulate. That Olavo de Carvalho was a reader and admirer of Corção is supported: he recommended Corção's books in his online course (community transcriptions, with one file mangling the name as 'Corsão'), and discussed a Permanência response to himself in a 2012 lecture. That Corção was 'the Olavo de Carvalho of the 1960s' is a press comparison: the headline of an article by Gabriel Arruda de Castro in the Gazeta do Povo of 14 November 2019. No source was found for the report that Olavo rejected it (to verify). His own site's Corção texts cannot currently be verified — olavodecarvalho.org now serves hijacked content — so his own written record on Corção awaits Wayback or print capture; until then the lecture corpus, cited by file and date, is the documented vehicle.",
+        "sources": ["cof-transcriptions", "gazeta-corcao-2019"]
       }
     ]
   },
@@ -713,7 +739,7 @@
       "title": "Revista do Livro da Biblioteca Nacional, n.57, ano 21 (2023) — Gustavo Corção dossier",
       "url": "https://www.pliniocorreadeoliveira.info/wp-content/uploads/2024/08/TD_2023_gustavo_corcao.pdf",
       "publisher": "Fundação Biblioteca Nacional",
-      "publisherNote": "Official Biblioteca Nacional publication carrying a Corção dossier, including Maurício Barcellos's work and the facsimile of Maritain's 1959 letter. Hosting caveat: the PDF is mirrored on the pro-Plinio archive site — labeled.",
+      "publisherNote": "Official Biblioteca Nacional publication carrying a Corção dossier, including Marcos Cotrim de Barcellos's work and the facsimile of Maritain's 1959 letter. Hosting caveat: the PDF is mirrored on the pro-Plinio archive site — labeled.",
       "type": "official"
     },
     {
@@ -742,7 +768,7 @@
     },
     {
       "id": "cdb-48anos",
-      "title": "48 anos sem Gustavo Corção, intelectual católico brasileiro — Yuri Portella",
+      "title": "48 anos sem Gustavo Corção, intelectual católico brasileiro — Yago Portella",
       "url": "https://www.centrodombosco.org/artigos/48-anos-sem-gustavo-corcao-intelectual-catolico-brasileiro",
       "publisher": "Centro Dom Bosco",
       "publisherNote": "Traditionalist organization — sympathetic perspective. Its profile omits the military-regime thread entirely, which this dataset records as part of the reception picture.",
@@ -769,7 +795,7 @@
       "title": "Gustavo Corção: breves apontamentos biográficos e cronologia — Paul Medeiros Krause (Dec 2019)",
       "url": "http://paulmedeiroskrause.blogspot.com/2019/12/gustavo-corcao-breves-apontamentos.html",
       "publisher": "Paul Medeiros Krause blog",
-      "publisherNote": "An admirer's chronology — sympathetic; years resting on it alone (Conversa em Sol Menor, 1980) are flagged.",
+      "publisherNote": "An admirer's chronology — sympathetic; years resting on it alone are flagged.",
       "type": "web"
     },
     {
@@ -793,8 +819,32 @@
       "title": "COF — community transcriptions of the Curso Online de Filosofia (585 lectures)",
       "url": "https://github.com/alissonryan/cof-olavo",
       "publisher": "Community transcription repository",
-      "publisherNote": "Community transcriptions of Olavo de Carvalho's lectures; per-file review status (revisada / revisao_pendente) is cited with each use, and verbatim quotation requires audio verification — reception entries here are paraphrase with file id and date.",
+      "publisherNote": "Community transcriptions of Olavo de Carvalho's lectures; per-file review status (revisada / revisao_pendente) is cited with each use, and verbatim quotation requires audio verification — reception entries here are paraphrase with file id and date. The repository page returned 404 in this project's link check of 21 December 2026; the archived copy is from 3 August 2026.",
       "type": "corpus"
+    },
+    {
+      "id": "rodrigues-cap-2012",
+      "title": "O intelectual e seu tempo: obras e correspondências de Alceu Amoroso Lima no período pós-1964 — Cândido Moreira Rodrigues, in Rodrigues & Jalles de Paula (orgs.), Intelectuais e militância católica no Brasil (EdUFMT, 2012), p.212",
+      "url": "https://www.pliniocorreadeoliveira.info/TD_2012_INTELECTUAIS_E_MILITANCIA_CATOLICA_NO_BRASIL.pdf",
+      "publisher": "EdUFMT",
+      "publisherNote": "Academic; quotes Alceu Amoroso Lima's letter to his daughter of 25 March 1963 from Cartas do pai (2nd ed., 2004, p.266). Same volume and same mirrored PDF as Jalles de Paula's chapter.",
+      "type": "academic"
+    },
+    {
+      "id": "jalles-rbhr-2013",
+      "title": "A descoberta da 'Outra': Gustavo Corção e a recepção do Concílio Vaticano II — Christiane Jalles de Paula, Revista Brasileira de História das Religiões, ano VI, n.16 (2013)",
+      "url": "https://periodicos.uem.br/ojs/index.php/RbhrAnpuh/article/download/22630/12699",
+      "publisher": "ANPUH / Universidade Estadual de Maringá",
+      "publisherNote": "Critical scholarship; quotes the January 1976 column and the archdiocese's declaration at length. Same author as the ANPUH paper, so not an independent second source.",
+      "type": "academic"
+    },
+    {
+      "id": "gazeta-corcao-2019",
+      "title": "Gustavo Corção: o Olavo de Carvalho (sem os palavrões) dos anos 1960 — Gabriel Arruda de Castro (14 Nov 2019)",
+      "url": "https://www.gazetadopovo.com.br/ideias/gustavo-corcao-o-olavo-de-carvalho-sem-os-palavroes-dos-anos-1960/",
+      "publisher": "Gazeta do Povo",
+      "publisherNote": "Press profile; cited for the headline comparison with Olavo de Carvalho.",
+      "type": "news"
     }
   ]
 }

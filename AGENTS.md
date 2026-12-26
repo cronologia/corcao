@@ -19,19 +19,22 @@ served by GitHub Pages.
 ## Subject-specific rules (on top of `sourcing-rules`)
 
 1. **There is NO documented Corção–TFP rupture — do not reintroduce one.**
-   The sources establish 1950s adversarial relations, then convergence circa
-   1969 (Jalles de Paula: "unindo-se a antigos adversários"). The relation is
-   modeled as three attributed framings — the DHBB's TFP-linkage of
-   Permanência, Permanência's own TFP-silent account contradicting it, and
-   Jalles's former-adversaries-later-allies reading — and asserted as none of
+   The sources establish convergence circa 1969 with former adversaries (Jalles
+   de Paula: "unindo-se a antigos adversários"). Jalles does not date the
+   earlier hostility — do not call it "1950s": that phrase describes Corção,
+   and the TFP was founded in 1960. The relation is
+   modeled as four attributed framings — the DHBB's TFP-linkage of
+   Permanência, Permanência's own TFP-silent account contradicting it,
+   Jalles's former-adversaries-later-allies reading, and the Mosteiro da Santa
+   Cruz's profile ("Collaborating with the TFP") — and asserted as none of
    them. The documented ruptures are: Alceu Amoroso Lima / Centro Dom Vital
-   (1963), the hierarchy (Dom Eugênio Sales, 1972–73), the Brazilian
+   (1963), the hierarchy (Dom Eugênio Sales, 1972–73 and January 1976), the Brazilian
    Benedictine Congregation (1974), and — per Jalles — Maritain in the
    Vatican II years. Any claim of a TFP rupture entering this dataset needs a
    primary document, dated and cited.
 2. **The regime thread is carried as attributed framings, both directions.**
    Jalles's "apóstolo da linha-dura" / "um dos artífices… da legitimação"
-   readings are his; the sympathetic profiles' omission of the thread is
+   readings are Jalles's own; the sympathetic profiles' omission of the thread is
    documented alongside. The site's own voice records the columns and their
    dates; it never adjudicates what they made him.
 3. **Corpus quotes REQUIRE AUDIO.** COF-corpus reception entries are
@@ -331,7 +334,7 @@ time-sensitive statuses are dated; testimony and video are perspectives, not
 fact sources. On top of them, this repo's contested terrain is listed in
 "Subject-specific rules" above and in `context.md` ("The posture"); the
 project's disambiguations live in the dataset's own `disambiguation.items[]`
-(the TFP three-framings item is the load-bearing one). The thread lanes in
+(the TFP four-framings item is the load-bearing one). The thread lanes in
 `meta.threads` are an editorial reading — five lanes, each with a cited
 `basis`; note that no separate lane was given to "the TFP relation" precisely
 because no rupture narrative exists to contain: the convergence events sit in
