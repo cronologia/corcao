@@ -8,7 +8,7 @@ Read `AGENTS.md` first (operating rules); this file is orientation.
 his first wife's death (1936) and a conversion through Chesterton and Maritain
 (1939), became one of the country's best-known Catholic writers — the
 conversion narrative *A Descoberta do Outro* (1944), the novel *Lições de
-Abismo* (1950), a newspaper column that ran for over three decades across the
+Abismo* (1950 or 1951, sources differ), a newspaper column that ran for over three decades across the
 major Rio papers. He rose inside the **Centro Dom Vital** under Alceu Amoroso
 Lima, led it during Alceu's absence (1951–53), and left it in **1963** with
 about 200 associates in the dispute over the Church of dialogue and the
@@ -17,13 +17,14 @@ revista and editora at once, still active today under continuators who
 describe themselves in traditionalist terms. He supported the 1964 coup in
 print and, in the critical scholarship's reading, became an "apostle of the
 linha-dura"; he clashed publicly with the Rio hierarchy under Dom Eugênio
-Sales (1972–73) and broke with the Brazilian Benedictine Congregation (1974),
+Sales (1972–73), was publicly condemned by the archdiocese in January 1976, and broke with the Brazilian Benedictine Congregation (1974),
 having been an oblate since his conversion years. He went progressively blind
 in the 1970s and died 6 July 1978.
 
 Why this project exists in the family: the `olavo` project keeps meeting
 Corção as the figure Olavo de Carvalho called himself a reader and admirer of,
-and as the "Olavo of the 1960s" of a press comparison he rejected. This repo
+and as the "Olavo of the 1960s" of a press comparison (no source found for the
+report that he rejected it). This repo
 gives Corção one documented, dated place to point at.
 
 ## The posture: attributed, never adjudicated
@@ -41,15 +42,17 @@ adjudicated**. The load-bearing cases:
    mentions the regime at all. The dataset records both framings with their
    authors; the site's voice takes neither.
 2. **There is NO documented Corção–TFP rupture.** This premise is corrected
-   and must not regress. What the sources establish: adversarial relations in
-   the 1950s, then **convergence circa 1969** — Jalles: "unindo-se a antigos
-   adversários" in the Dominicans campaign. Three framings of the relation
+   and must not regress. What the sources establish: **convergence
+   circa 1969** with former adversaries (Jalles does not date the earlier
+   hostility) — Jalles: "unindo-se a antigos
+   adversários" in the Dominicans campaign. Four framings of the relation
    exist and are all recorded, none asserted: (i) the DHBB's claim that
    Permanência was among "publicações dadas à… TFP"; (ii) Permanência's own
    TFP-silent independent-foundation narrative, which contradicts the DHBB;
-   (iii) Jalles's former-adversaries-later-allies reading. The documented
+   (iii) Jalles's former-adversaries-later-allies reading; (iv) the Mosteiro da
+   Santa Cruz's profile, which has him "Collaborating with the TFP". The documented
    ruptures are with **Alceu / the Centro Dom Vital (1963)**, **the hierarchy
-   (Dom Eugênio Sales, 1972–73)**, and **the Benedictine Congregation
+   (Dom Eugênio Sales, 1972–73 and January 1976)**, and **the Benedictine Congregation
    (1974)** — plus, per Jalles, with **Maritain** in the Vatican II years.
 3. **Permanência's founding is layered, not contradictory.** Fleichman
    distinguishes a political founding (the August 1968 launch conference,
@@ -81,7 +84,7 @@ known-zero routes) before sweeping.
   Permanência's own account.
 - **Corção admired-by vs. compared-to Olavo de Carvalho** are distinct claims
   with different evidence (corpus loci vs. a 2019 press comparison he
-  rejected); the written record awaits Wayback/print capture since
+  is said to have rejected, no source found); the written record awaits Wayback/print capture since
   olavodecarvalho.org was hijacked.
 - **Present-day Permanência ties** (Mosteiro da Santa Cruz, FSSPX milieu)
   rest on the continuators' own pages — labeled self-description.

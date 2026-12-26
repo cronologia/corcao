@@ -23,22 +23,21 @@ corpus.
   [cronologia/core](https://github.com/cronologia/core)'s template:
   `node scripts/validate-data.js && node build.js && node --test`.
 - English is authoritative; `es`/`pt` are pre-authored translation caches with
-  a visible disclaimer. **The caches are not yet authored** — the i18n
-  completeness tests fail by design until they are.
+  a visible disclaimer. Both caches are complete; the i18n completeness tests
+  fail if a string is missing or stale.
 
 ## Status
 
 Dataset authored 2026-08-11 from the compiled research report (verified-live
-fetches of that date, access modes recorded). Live: 39 events, 11 facts, 11
-figures, 8 organizations, 4 disambiguation items, 17 references across the
+fetches of that date, access modes recorded). Corrected 2026-12-26 after a source-by-source review (#12, #13).
+Live: 40 events, 11 facts, 11
+figures, 8 organizations, 4 disambiguation items, 20 references across the
 perspective spectrum (academic-critical, institutional, continuator-sympathetic,
 testimony, corpus). Thread lanes declared (5, each with its basis); chronology
 spine and swimlanes on.
 
 Open items:
 
-- **Translation caches** (`data/i18n/{pt,es}.json`) are empty — author them and
-  the two failing i18n tests go green.
 - **Press pages pending Brazilian capture**: the 1978 obituaries
   (JB / O Globo, 07/07/1978) and the O Globo Permanência launch report
   (19/08/1968) are attested via Jalles de Paula's scholarship; the Hemeroteca
@@ -54,5 +53,5 @@ Open items:
 - **Fratres in Unum interview with Dom Lourenço Fleichman (2008)**: origin
   server unreachable this session (HTTP 522) and the deep URL was not captured
   — retry and archive before citing.
-- **Wayback snapshots** for the references (`scripts/archive-refs.js`) not yet
-  run.
+- **COF transcription repository**: the page returned 404 in the link check of
+  2026-12-21 (#2); the site links the archived copy of 2026-08-03.
