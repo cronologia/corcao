@@ -109,6 +109,7 @@
   ],
   "events": [
     {
+      "id": "birth-of-gustavo-corcao-braga",
       "year": 1896,
       "date": "1896-12-17",
       "dateVerified": true,
@@ -119,6 +120,7 @@
       "threads": ["life"]
     },
     {
+      "id": "escola-politecnica-years",
       "year": 1920,
       "date": "1913–1920",
       "dateVerified": true,
@@ -129,6 +131,7 @@
       "threads": ["life"]
     },
     {
+      "id": "professor-of-electronics-at-the-escola-tecnica",
       "year": 1935,
       "date": "1935",
       "dateVerified": true,
@@ -139,6 +142,7 @@
       "threads": ["life"]
     },
     {
+      "id": "death-of-his-first-wife-diva-paiva",
       "year": 1936,
       "date": "1936",
       "dateVerified": true,
@@ -149,6 +153,7 @@
       "threads": ["life"]
     },
     {
+      "id": "conversion-to-catholicism",
       "year": 1939,
       "date": "1939",
       "dateVerified": true,
@@ -159,6 +164,7 @@
       "threads": ["life", "church-disputes"]
     },
     {
+      "id": "descoberta-do-outro",
       "year": 1944,
       "date": "1944",
       "dateVerified": true,
@@ -169,6 +175,7 @@
       "threads": ["works-reception", "press-regime"]
     },
     {
+      "id": "joins-the-anti-estado-novo-resistencia",
       "year": 1945,
       "date": "1945",
       "dateVerified": true,
@@ -179,6 +186,7 @@
       "threads": ["press-regime", "life"]
     },
     {
+      "id": "columnist-of-the-tribuna-da-imprensa-at-carlos",
       "year": 1949,
       "date": "1949–1952",
       "dateVerified": true,
@@ -189,6 +197,7 @@
       "threads": ["press-regime"]
     },
     {
+      "id": "licoes-de-abismo-agir-his-only-novel",
       "year": 1950,
       "date": "1950",
       "dateVerified": false,
@@ -204,6 +213,7 @@
       "threads": ["works-reception"]
     },
     {
+      "id": "leads-the-centro-dom-vital-in-limas-absence",
       "year": 1951,
       "date": "1951–1953",
       "dateVerified": true,
@@ -214,6 +224,7 @@
       "threads": ["church-disputes", "life"]
     },
     {
+      "id": "his-column-syndicates-across-the-brazilian-press",
       "year": 1954,
       "date": "1954–1960",
       "dateVerified": true,
@@ -224,6 +235,7 @@
       "threads": ["press-regime"]
     },
     {
+      "id": "jacques-maritain-writes-to-corcao",
       "year": 1959,
       "date": "1959-08-09",
       "dateVerified": true,
@@ -234,6 +246,7 @@
       "threads": ["works-reception", "church-disputes"]
     },
     {
+      "id": "leaves-the-centro-dom-vital-with-about-200",
       "year": 1963,
       "date": "1963",
       "dateVerified": true,
@@ -244,6 +257,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "ordem-stops-circulating",
       "year": 1964,
       "date": "1964",
       "dateVerified": true,
@@ -254,6 +268,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "hails-the-1964-coup-in-the-diario-de-noticias",
       "year": 1964,
       "date": "1964-04-03",
       "dateVerified": true,
@@ -264,6 +279,7 @@
       "threads": ["press-regime"]
     },
     {
+      "id": "linha-dura-option",
       "year": 1965,
       "date": "1965–1966",
       "dateVerified": true,
@@ -275,6 +291,7 @@
       "threads": ["press-regime", "church-disputes"]
     },
     {
+      "id": "ends-the-diario-de-noticias-collaboration",
       "year": 1967,
       "date": "1967",
       "dateVerified": false,
@@ -291,6 +308,7 @@
       "threads": ["press-regime", "life"]
     },
     {
+      "id": "first-cronica-in-o-globo",
       "year": 1968,
       "date": "1968-04-11",
       "dateVerified": true,
@@ -301,6 +319,7 @@
       "threads": ["press-regime"]
     },
     {
+      "id": "public-launch-of-permanencia-packs-the-mec",
       "year": 1968,
       "date": "1968-08",
       "dateVerified": true,
@@ -312,6 +331,7 @@
       "threads": ["permanencia"]
     },
     {
+      "id": "open-letter-to-the-nuncio-dom-sebastiano-baggio",
       "year": 1968,
       "date": "1968-09-14",
       "dateVerified": true,
@@ -322,6 +342,7 @@
       "threads": ["church-disputes", "permanencia"]
     },
     {
+      "id": "permanencias-religious-founding-with-a-mass",
       "year": 1968,
       "date": "1968-09-29",
       "dateVerified": true,
@@ -333,6 +354,7 @@
       "threads": ["permanencia"]
     },
     {
+      "id": "o-cruzeiro-reports-the-revista-permanencias",
       "year": 1968,
       "date": "1968-10-12",
       "dateVerified": true,
@@ -343,6 +365,7 @@
       "threads": ["permanencia", "works-reception"]
     },
     {
+      "id": "tempo-e-contratempo-permanencias-first-house",
       "year": 1969,
       "date": "1969",
       "dateVerified": true,
@@ -353,6 +376,7 @@
       "threads": ["permanencia", "works-reception"]
     },
     {
+      "id": "colegio-sion-campaign",
       "year": 1969,
       "date": "1969-02-01",
       "dateVerified": true,
@@ -363,6 +387,7 @@
       "threads": ["church-disputes", "press-regime"]
     },
     {
+      "id": "campaign-against-the-dominicans",
       "year": 1969,
       "date": "1969-11",
       "dateVerified": true,
@@ -373,6 +398,7 @@
       "threads": ["church-disputes", "press-regime", "permanencia"]
     },
     {
+      "id": "document-by-200-laymen-to-the-cnbb-assembly",
       "year": 1970,
       "date": "1970-05",
       "dateVerified": true,
@@ -383,6 +409,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "first-public-clash-with-dom-eugenio-sales",
       "year": 1972,
       "date": "1972-01-27",
       "dateVerified": true,
@@ -393,6 +420,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "second-clash-with-the-hierarchy",
       "year": 1973,
       "date": "1973-01-22",
       "dateVerified": true,
@@ -403,6 +431,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "o-seculo-do-nada-record",
       "year": 1973,
       "date": "1973",
       "dateVerified": true,
@@ -413,6 +442,7 @@
       "threads": ["works-reception"]
     },
     {
+      "id": "rupture-with-the-brazilian-benedictine",
       "year": 1974,
       "date": "1974",
       "dateVerified": true,
@@ -424,6 +454,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "progressive-blindness",
       "year": 1974,
       "date": "1970s",
       "dateVerified": false,
@@ -439,6 +470,7 @@
       "threads": ["life", "church-disputes"]
     },
     {
+      "id": "attacks-paul-vi-over-spain",
       "year": 1976,
       "date": "1976-01-22",
       "dateVerified": true,
@@ -449,6 +481,7 @@
       "threads": ["church-disputes"]
     },
     {
+      "id": "death-of-gustavo-corcao",
       "year": 1978,
       "date": "1978-07-06",
       "dateVerified": true,
@@ -460,6 +493,7 @@
       "threads": ["life"]
     },
     {
+      "id": "posthumous-collected-memoirs",
       "year": 1980,
       "date": "1980",
       "dateVerified": true,
@@ -470,6 +504,7 @@
       "threads": ["works-reception"]
     },
     {
+      "id": "as-descontinuidades-da-criacao-published",
       "year": 1992,
       "date": "1992",
       "dateVerified": true,
@@ -480,6 +515,7 @@
       "threads": ["works-reception", "permanencia"]
     },
     {
+      "id": "melhores-cronicas-gustavo-corcao-global",
       "year": 2010,
       "date": "2010",
       "dateVerified": true,
@@ -490,6 +526,7 @@
       "threads": ["works-reception"]
     },
     {
+      "id": "reception-in-the-cof-corpus",
       "year": 2012,
       "date": "2012-01-21",
       "dateVerified": true,
@@ -500,6 +537,7 @@
       "threads": ["works-reception"]
     },
     {
+      "id": "reception-in-the-cof-corpus-2015",
       "year": 2015,
       "date": "2015-01-17",
       "dateVerified": true,
@@ -510,6 +548,7 @@
       "threads": ["works-reception"]
     },
     {
+      "id": "permanencias-commemorative-and-scholarly",
       "year": 2018,
       "date": "2012–2020",
       "dateVerified": true,
@@ -520,6 +559,7 @@
       "threads": ["works-reception", "permanencia"]
     },
     {
+      "id": "biblioteca-nacionals-revista-do-livro-carries",
       "year": 2023,
       "date": "2023",
       "dateVerified": true,
@@ -532,6 +572,7 @@
   ],
   "figures": [
     {
+      "id": "alceu-amoroso-lima-tristao-de-ataide",
       "name": "Alceu Amoroso Lima (Tristão de Ataíde)",
       "role": "Catholic intellectual, president of the Centro Dom Vital from 1928; Corção's sponsor into Catholic letters in 1939 and his chief adversary after 1953/1963. Both directions are documented: Corção's press campaigns against him (the crônica of 16 September 1966 accusing him of inciting youth 'pela causa comunista', per Jalles de Paula) and Alceu's reading of Corção (a letter of 25 March 1963 sees in him the passion for liberty 'ceder ao medo da liberdade e ao culto da autoridade'). Alceu nonetheless wrote the Jornal do Brasil obituary of Corção and, per a single-source Wikipedia detail, attended his seventh-day mass.",
       "dates": "1893–1983",
@@ -539,6 +580,7 @@
       "sources": ["cpdoc-alceu", "jalles-rbh-2012", "rodrigues-cap-2012", "jalles-cap-2012", "wiki-corcao"]
     },
     {
+      "id": "plinio-correa-de-oliveira",
       "name": "Plinio Corrêa de Oliveira",
       "role": "Founder of the TFP (1960). His relation to Corção is a matter of parallel, sometimes converging traditionalisms, framed four ways by the sources: the DHBB lists Corção as a collaborator of publications it links to the TFP, including Permanência; Permanência's own history never mentions the TFP; Jalles de Paula calls the TFP milieu Corção's 'antigos adversários' whom he joined circa 1969; and the Mosteiro da Santa Cruz's profile has him 'collaborating with the TFP'. No primary document of a Corção–Plinio rupture was found in the sources reached — see the disambiguation section.",
       "dates": "1908–1995",
@@ -546,6 +588,7 @@
       "sources": ["cpdoc-corcao", "permanencia-quemsomos", "jalles-anpuh-2011", "mosteiro-corcao"]
     },
     {
+      "id": "julio-fleichman",
       "name": "Júlio Fleichman",
       "role": "Jewish convert to Catholicism (baptized by Dom Marcos Barbosa), Corção's principal collaborator, juridical founder of Permanência and its president from 1969 to 2003/04. His long interview is the core Permanência-side memoir of the whole story — testimony, used here only as attributed perspective.",
       "dates": "1928–2005",
@@ -553,18 +596,21 @@
       "sources": ["permanencia-fleichman", "permanencia-quemsomos"]
     },
     {
+      "id": "alfredo-lage",
       "name": "Alfredo Lage",
       "role": "Director of the revista Permanência at its 1968 launch; named in Fleichman's memoir among the Centro Dom Vital mentors around Corção, with Fernando Carneiro and Fábio Alves Ribeiro.",
       "country": "Brazil",
       "sources": ["jalles-cap-2012", "permanencia-fleichman"]
     },
     {
+      "id": "dom-lourenco-fleichman-osb",
       "name": "Dom Lourenço Fleichman, OSB",
       "role": "Júlio Fleichman's son, Benedictine of the Mosteiro da Santa Cruz (Nova Friburgo); celebrates the Tridentine Mass at Permanência's Capela São Miguel Arcanjo, edited Gustavo Corção tomista (2012), and is the continuators' current spiritual reference — per Permanência's and the monastery's own pages, traditionalist self-descriptions labeled as such.",
       "country": "Brazil",
       "sources": ["permanencia-quemsomos", "mosteiro-corcao"]
     },
     {
+      "id": "dom-jaime-de-barros-camara",
       "name": "Dom Jaime de Barros Câmara",
       "role": "Cardinal-archbishop of Rio de Janeiro. Per Fleichman's memoir — Permanência-side testimony — he told Corção's group in the Centro Dom Vital dispute 'vocês fiquem, quem vai sair é ele', but in the end 'não fez nada', and Corção told him the group was 'realmente decepcionados'; he later celebrated Permanência's founding mass on 29 September 1968.",
       "dates": "1894–1971",
@@ -572,6 +618,7 @@
       "sources": ["permanencia-fleichman", "permanencia-quemsomos"]
     },
     {
+      "id": "dom-eugenio-sales",
       "name": "Dom Eugênio Sales",
       "role": "Archbishop of Rio de Janeiro from 1971. His side of the 1972 clash and the Curia's 1973 note exhorting the faithful not to follow 'pessoas que… hoje se excedem' were followed by the archdiocese's declaration of January 1976, which 'condena com veemência a atitude do Sr. Gustavo Corção' after a column against Paul VI.",
       "dates": "1920–2012",
@@ -579,6 +626,7 @@
       "sources": ["jalles-anpuh-2011", "jalles-rbhr-2013"]
     },
     {
+      "id": "carlos-lacerda",
       "name": "Carlos Lacerda",
       "role": "Journalist and politician; brought Corção to the Tribuna da Imprensa in 1949. The DHBB credits Corção and Alceu Amoroso Lima jointly with his conversion to Catholicism.",
       "dates": "1914–1977",
@@ -586,6 +634,7 @@
       "sources": ["cpdoc-corcao"]
     },
     {
+      "id": "jacques-maritain",
       "name": "Jacques Maritain",
       "role": "French Thomist philosopher, one of the readings behind Corção's 1939 conversion — 'seu mestre de conversão' — and correspondent (letter of 9 August 1959, facsimile in the BN dossier). Jalles de Paula dates Corção's rupture with him to the Vatican II years; O Século do Nada (1973) attacks him directly.",
       "dates": "1882–1973",
@@ -593,6 +642,7 @@
       "sources": ["bn-revistadolivro-57", "jalles-anpuh-2011", "krause-blog"]
     },
     {
+      "id": "nelson-rodrigues",
       "name": "Nelson Rodrigues",
       "role": "Playwright and columnist, a non-Catholic ally: per Fleichman's memoir — Permanência-side, single source — he wrote articles honoring Corção and a 'Carta a um milionário paulista' asking that Permanência be financially sustained.",
       "dates": "1912–1980",
@@ -600,6 +650,7 @@
       "sources": ["permanencia-fleichman"]
     },
     {
+      "id": "olavo-de-carvalho",
       "name": "Olavo de Carvalho",
       "role": "Philosopher-polemicist of a later generation who called himself a reader and admirer of Corção and recommended his books in the Curso Online de Filosofia; the comparison of him to Corção ('o Olavo de Carvalho dos anos 1960') comes from a Gazeta do Povo headline of 14 November 2019; no source was found for the report that he rejected it (to verify). His own site's Corção texts are unreachable — the domain now serves hijacked content — so his written engagement awaits Wayback or print capture; the lecture corpus is the documented vehicle here.",
       "dates": "1947–2022",
@@ -685,6 +736,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "cpdoc-corcao",
